@@ -1,16 +1,7 @@
-# Swap Two Variables
+a = 10
+b = 20
 
-a = int(input("Enter first number: "))
-b = int(input("Enter second number: "))
+a, b = b, a
 
-print("Before Swapping:")
-print("a =", a)
-print("b =", b)
-
-temp = a
-a = b
-b = temp
-
-print("After Swapping:")
 print("a =", a)
 print("b =", b)
