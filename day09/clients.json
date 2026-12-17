@@ -1,0 +1,50 @@
+[
+    {
+        "name": "Rahul",
+        "city": "Rajkot",
+        "services": [
+            "SEO",
+            "Website"
+        ]
+    },
+    {
+        "name": "Priya",
+        "city": "Ahmedabad",
+        "services": [
+            "Social Media",
+            "SEO"
+        ]
+    },
+    {
+        "name": "Amit",
+        "city": "Surat",
+        "services": [
+            "Website",
+            "PPC"
+        ]
+    },
+    {
+        "name": "Neha",
+        "city": "Rajkot",
+        "services": [
+            "SEO",
+            "Content"
+        ]
+    },
+    {
+        "name": "Krisha",
+        "city": "Ahmedabad",
+        "services": [
+            "PPC",
+            "Social Media"
+        ]
+    },
+    {
+        "name": "Meet",
+        "city": "Vadodara",
+        "services": [
+            "SEO",
+            "Website"
+        ]
+    }
+]
