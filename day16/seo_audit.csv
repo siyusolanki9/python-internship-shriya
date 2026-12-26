@@ -1,0 +1,21 @@
+url,status_code,title,title_length,meta_description,description_length,h1_count,images_missing_alt,word_count,issues,error
+https://digitalrankweb.com,200,No.1 App Development Agency | App Development Services India,60,"Digital Rank Web is India's No. 1 App Development Agency, 100% trusted turning ideas into scalable iOS, Android & Flutter apps. Hire developers & launch faster.",160,1,62,2102,Images missing alt,
+https://digitalrankweb.com/about,404,,0,,0,0,0,0,URL request failed,404 Client Error: Not Found for url: https://www.digitalrankweb.com/about
+https://digitalrankweb.com/contact,404,,0,,0,0,0,0,URL request failed,404 Client Error: Not Found for url: https://www.digitalrankweb.com/contact
+https://digitalrankweb.com/services,404,,0,,0,0,0,0,URL request failed,404 Client Error: Not Found for url: https://www.digitalrankweb.com/services
+https://digitalrankweb.com/blog,200,"App Development Blog | Tips, Trends & Insights",46,"Read the Digital Rank Web app development blog for the latest web development insights, tutorials, trends and expert tips from our development team.",148,1,55,1596,Images missing alt,
+https://digitalrankweb.com/seo,404,,0,,0,0,0,0,URL request failed,404 Client Error: Not Found for url: https://www.digitalrankweb.com/seo
+https://digitalrankweb.com/portfolio,200,App Development Portfolio | 100+ Projects Delivered,51,Explore our app development portfolio and web development portfolio - real apps & websites built for startups and enterprises across the globe.,143,1,57,1494,Images missing alt,
+https://digitalrankweb.com/careers,200,Digital Rank Web Careers | Join Our Software Team,49,Explore Digital Rank Web careers and software company jobs in Rajkot. Grow your career with a fast-growing app & web development company.,137,1,55,1547,Images missing alt,
+https://digitalrankweb.com/privacy-policy,200,Privacy Policy | Digital Rank Web,33,"Read the Digital Rank Web privacy policy to understand how we collect, use, and protect your personal information when you use our website and services.",152,1,55,1521,Images missing alt,
+https://digitalrankweb.com/terms,404,,0,,0,0,0,0,URL request failed,404 Client Error: Not Found for url: https://www.digitalrankweb.com/terms
+https://digitalrankweb.com/digital-marketing,404,,0,,0,0,0,0,URL request failed,404 Client Error: Not Found for url: https://www.digitalrankweb.com/digital-marketing
+https://digitalrankweb.com/web-development,404,,0,,0,0,0,0,URL request failed,404 Client Error: Not Found for url: https://www.digitalrankweb.com/web-development
+https://digitalrankweb.com/social-media,404,,0,,0,0,0,0,URL request failed,404 Client Error: Not Found for url: https://www.digitalrankweb.com/social-media
+https://digitalrankweb.com/content-marketing,404,,0,,0,0,0,0,URL request failed,404 Client Error: Not Found for url: https://www.digitalrankweb.com/content-marketing
+https://digitalrankweb.com/keyword-research,404,,0,,0,0,0,0,URL request failed,404 Client Error: Not Found for url: https://www.digitalrankweb.com/keyword-research
+https://digitalrankweb.com/local-seo,404,,0,,0,0,0,0,URL request failed,404 Client Error: Not Found for url: https://www.digitalrankweb.com/local-seo
+https://digitalrankweb.com/website-design,404,,0,,0,0,0,0,URL request failed,404 Client Error: Not Found for url: https://www.digitalrankweb.com/website-design
+https://digitalrankweb.com/our-team,404,,0,,0,0,0,0,URL request failed,404 Client Error: Not Found for url: https://www.digitalrankweb.com/our-team
+https://digitalrankweb.com/sitemap,200,Sitemap | Digital Rank Web,26,"Browse the complete sitemap of Digital Rank Web — every service, industry, and page we offer, in one place.",107,1,55,1371,Title missing or too short; Images missing alt,
+https://digitalrankweb.com/products,200,Ready Made SaaS Products | White Label Software Solutions,57,"Explore ready made SaaS products and white label software products from Digital Rank Web. Launch faster with pre-built, fully customizable software solutions.",158,1,55,1716,Images missing alt,
